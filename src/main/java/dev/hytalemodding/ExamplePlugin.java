@@ -25,7 +25,7 @@ public class ExamplePlugin extends JavaPlugin {
         SelectionManager selectionManager = new SelectionManager();
         ColonyRegistry colonyRegistry = new ColonyRegistry();
 
-        this.getCommandRegistry().registerCommand(new ColonyCommand(config, selectionManager, colonyRegistry));
+        this.getCommandRegistry().registerCommand(new ColonyCommand("colonie", "Gestion des colonies", config, selectionManager, colonyRegistry));
 
         ZoneWandListener wandListener = new ZoneWandListener(config, selectionManager);
         registerInteractionEvents(wandListener);

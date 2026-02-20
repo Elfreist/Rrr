@@ -28,7 +28,7 @@ public final class ZoneWandListener {
         }
 
         if (!ApiReflection.isHoldingWand(player, config.wandItemId())) {
-            ApiReflection.sendMessage(player, "Tu dois tenir une Tool_Hatchet_Wood pour sélectionner.");
+            ApiReflection.sendMessage(player, "Tu dois tenir une wooden_axe pour sélectionner.");
             return;
         }
 
